@@ -1,0 +1,5 @@
+pandas
+gspread
+gspread-formatting
+google-auth
+python-dotenv
